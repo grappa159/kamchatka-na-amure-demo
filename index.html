@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#F3F0E7">
+  <meta name="description" content="Демонстрационный сайт кафе «Камчатка на Амуре» в Комсомольске-на-Амуре. Адрес, местное время и маршрут до проспекта Мира, 24/1.">
+  <title>Камчатка на Амуре — кафе в Комсомольске-на-Амуре</title>
+  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/cormorantgaramond-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./assets/css/theme.css">
+  <link rel="stylesheet" href="./assets/css/core.css">
+  <link rel="stylesheet" href="./assets/css/responsive.css">
+  <script type="module" src="./assets/js/core.js"></script>
+</head>
+<body>
+  <svg class="svg-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="icon-mark" viewBox="0 0 42 42">
+      <rect x="1" y="1" width="40" height="40" rx="8"/>
+      <path d="m6 27 9-11 5 5 7-10 9 16M6 31c6-3 10-3 15 0s9 3 15 0"/>
+      <circle cx="13" cy="11.5" r="2" fill="var(--copper)" stroke="none"/>
+    </symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+    </symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24">
+      <path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/>
+    </symbol>
+    <symbol id="icon-route" viewBox="0 0 24 24">
+      <path d="m20 4-5.8 16-3-7.2L4 9.8 20 4Z"/>
+    </symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 5V4H6a2 2 0 0 0-2 2v10h1"/>
+    </symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24">
+      <path d="M4 8h16M4 16h16"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="m6 6 12 12M18 6 6 18"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">К основному содержанию</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="#main" aria-label="Камчатка на Амуре — к началу">
+        <svg class="brand-icon" aria-hidden="true"><use href="#icon-mark"/></svg>
+        <span>Камчатка<br>на Амуре</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" hidden>
+        <svg class="icon menu-open-icon" aria-hidden="true"><use href="#icon-menu"/></svg>
+        <svg class="icon menu-close-icon" aria-hidden="true"><use href="#icon-close"/></svg>
+        <span>Меню</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Основная навигация">
+        <a href="#about">О кафе</a>
+        <a href="#visit">Контакты</a>
+      </nav>
+      <div class="header-visit"><span class="opening-inline" data-opening-hours hidden><span data-opening-value></span></span><a class="button button-outline header-action" href="#visit">Запланировать визит</a></div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero shell" data-lighting aria-labelledby="hero-title">
+      <div class="hero-body">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="copper-rule" aria-hidden="true"></span>Комсомольск-на-Амуре · проспект Мира</p>
+          <h1 id="hero-title"><span>Камчатка</span><span class="second-line">на Амуре</span></h1>
+          <p class="hero-intro">Место для тёплых встреч на Дальнем Востоке.</p>
+          <div class="actions">
+            <a class="button button-primary" data-route href="https://yandex.ru/maps/?mode=routes&amp;rtext=~%D0%9A%D0%BE%D0%BC%D1%81%D0%BE%D0%BC%D0%BE%D0%BB%D1%8C%D1%81%D0%BA-%D0%BD%D0%B0-%D0%90%D0%BC%D1%83%D1%80%D0%B5%2C%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%9C%D0%B8%D1%80%D0%B0%2C%2024%2F1" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#icon-route"/></svg>Построить маршрут
+            </a>
+            <a class="button button-outline" href="#visit">Запланировать визит</a>
+          </div>
+        </div>
+
+        <div class="hero-art" data-animate aria-hidden="true">
+          <svg viewBox="0 0 680 580" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox">
+                <stop stop-color="#f8ebd3"/><stop offset="1" stop-color="#d7a983"/>
+              </linearGradient>
+              <radialGradient id="light">
+                <stop stop-color="var(--sky-light)" stop-opacity=".85"/><stop offset="1" stop-color="var(--sky-light)" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="sun" x2="0" y2="1">
+                <stop stop-color="#cf8a60"/><stop offset="1" stop-color="#b86c48"/>
+              </linearGradient>
+              <linearGradient id="river" x2="0" y2="1">
+                <stop stop-color="#d6b494"/><stop offset=".56" stop-color="#9f9e84"/><stop offset="1" stop-color="#667e74"/>
+              </linearGradient>
+              <pattern id="grain" width="37" height="41" patternUnits="userSpaceOnUse">
+                <path d="M1 3h1m11 2h1m8-3h1m10 3h1m3 6h1m-21 1h1m-13 2h1m23 2h1m-9 3h1m-17 1h1m8 2h1m19 3h1m-9 4h1m-19-3h1m6 5h1m5 5h1m15-3h1m-28 4h1m33 2h1" fill="none" stroke="#fff9e6" stroke-opacity=".67" stroke-width=".7"/>
+                <path d="M6 2h1m12 6h1m10 3h1m-17 5h1m-15 1h1m31 3h1m-30 4h1m22 2h1m-13 2h1m22 4h1m-17 1h1m-17 4h1m21 2h1" fill="none" stroke="#183d43" stroke-opacity=".42" stroke-width=".6"/>
+              </pattern>
+              <path id="high-contour" d="M-25 225c78-62 173-54 251-106C303 67 292 27 378 1c79-24 125 15 199 7 52-5 100-42 130-40"/>
+              <path id="low-contour" d="M-28 377c96-58 163-47 240-77 89-35 108-79 185-84 88-5 154 66 302-14"/>
+            </defs>
+            <path fill="url(#sky)" d="M0 0h680v580H0z"/>
+            <ellipse cx="437" cy="172" rx="345" ry="265" fill="url(#light)"/>
+            <g fill="none" stroke="#9e684c" stroke-opacity=".37" stroke-width=".85">
+              <use href="#high-contour" y="-56"/><use href="#high-contour" y="-42"/>
+              <use href="#high-contour" y="-28"/><use href="#high-contour" y="-14"/>
+              <use href="#high-contour"/><use href="#high-contour" y="14"/>
+              <use href="#high-contour" y="28"/><use href="#high-contour" y="42"/>
+              <use href="#high-contour" y="56"/><use href="#high-contour" y="70"/>
+              <use class="extra-contour" href="#high-contour" y="84"/><use class="extra-contour" href="#high-contour" y="98"/>
+              <use class="extra-contour" href="#high-contour" y="112"/><use class="extra-contour" href="#high-contour" y="126"/>
+            </g>
+            <circle cx="464" cy="171" r="84" fill="none" stroke="#ac6948" stroke-opacity=".43"/>
+            <circle cx="464" cy="171" r="72" fill="url(#sun)"/>
+            <path class="ridge-drift" fill="#d2d7cc" d="M-12 303 38 298l63-29 30 1 56-46 25 6 38-41 22 17 20 5 22 30 18-3 41 35 44-17 25 5 69-49 14 3 45-36 33 32 19 3 76 41v340H-12Z"/>
+            <path fill="#a4b0a1" d="m-4 351 83-46 20 5 61-28 43 7 50-42 28 11 31 28 18 2 44 31 64-29 31 6 67-35 23 3 50-22 26 15 53-19v342H-4Z"/>
+            <path fill="#78908a" d="m-4 333 52-36 82 25 33-15 38 24 29-8 43 32 55-4 40 14 42-9 59-42 26 4 57-28 26 14 59-29 48 10v295H-4Z"/>
+            <g fill="none" stroke="#e9e9d4" stroke-opacity=".29" stroke-width="1">
+              <use href="#low-contour"/><use href="#low-contour" y="11"/><use href="#low-contour" y="22"/>
+            </g>
+            <path fill="url(#river)" d="M0 382c97-5 156 14 256 4 110-12 203-44 333-51 49-2 81 0 91 2v243H0z"/>
+            <path fill="#315d62" d="m0 341 42-20 62 49 37-3 59 34 85 12c-63 7-115 18-112 32 3 12 67 19 133 25 50 5 96 14 97 25 1 17-92 32-112 51-8 7-3 19 6 34H0Z"/>
+            <path fill="#315d62" d="m680 286-44 34-82 31-59 8c-40 7-56 12-57 19-1 6 24 14 64 18 41 5 119 11 111 25-8 13-84 19-113 30-34 14 91 20 180 33Z"/>
+            <g class="river-drift" fill="none" stroke="#315d62" stroke-width="1" opacity=".18">
+              <path d="M177 407c139 28 314-55 460-63M196 435c79-10 217-39 298-25 50 9-9 25-72 34-37 5-96 14-99 21M221 448c85-2 137-30 229-31 50 0-21 15-61 20M323 489c166-29 251-27 357-15M320 506c123-26 280-33 360-10"/>
+            </g>
+            <path fill="#183d43" d="M0 466c44-12 53-4 82 10l32-2 43 25 50 12c60 11 50 36 38 69H0Zm680-57c-29 22-49 35-90 49-46 15 4 27 24 36 25 11 0 26-55 42-38 11-71 23-81 44h202Z"/>
+            <path fill="#183d43" d="M0 556c111-36 142-10 221-7 60 2 106-11 153-5 64 8 103 11 177 1l129 7v28H0z" opacity=".82"/>
+            <g fill="none" stroke="#d2d7cc" stroke-opacity=".33" stroke-width=".8">
+              <path d="M-5 499c74-4 83 33 156 30 34-1 41 20 63 23m-219-42c57 1 82 32 156 30 26 0 41 17 54 22m-210-41c51 1 86 31 151 30 23 0 42 15 47 20m-198-38c51 3 99 30 142 30 23 0 35 8 41 16"/>
+              <path d="M687 472c-61 21-45 44-88 65-42 20-84 21-95 53m183-107c-49 15-39 45-84 64-39 17-62 20-75 41m159-93c-36 12-37 44-72 57-31 12-54 18-61 35m133-79c-32 19-26 39-66 53-29 10-38 16-44 27"/>
+            </g>
+            <path d="M0 0h680v580H0z" fill="url(#grain)" opacity=".55"/>
+            <path d="M22 22h636v536H22z" fill="none" stroke="#f3f0e7" stroke-opacity=".54" stroke-width="1"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="info-strip" aria-label="Информация для визита">
+        <div class="info-item clock-info" data-clock-panel hidden>
+          <svg class="icon" aria-hidden="true"><use href="#icon-clock"/></svg>
+          <div><span class="micro">Местное время</span><span class="info-value clock-value"><time data-clock></time><span>UTC+10</span></span></div>
+        </div>
+        <div class="info-item" data-opening-hours hidden>
+          <svg class="icon" aria-hidden="true"><use href="#icon-clock"/></svg>
+          <div><span class="micro">Режим работы</span><span class="info-value" data-opening-value></span></div>
+        </div>
+        <a class="info-item" href="#visit">
+          <svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg>
+          <div><span class="micro">Адрес</span><span class="info-value">Проспект Мира, 24/1 · 2 этаж</span></div>
+        </a>
+        <a class="info-item" data-route href="https://yandex.ru/maps/?mode=routes&amp;rtext=~%D0%9A%D0%BE%D0%BC%D1%81%D0%BE%D0%BC%D0%BE%D0%BB%D1%8C%D1%81%D0%BA-%D0%BD%D0%B0-%D0%90%D0%BC%D1%83%D1%80%D0%B5%2C%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%9C%D0%B8%D1%80%D0%B0%2C%2024%2F1" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#icon-route"/></svg>
+          <div><span class="micro">Маршрут</span><span class="info-value">Открыть в Яндекс Картах</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="about" id="about" tabindex="-1" aria-labelledby="about-title">
+      <div class="shell about-layout">
+        <div class="about-copy">
+          <p class="eyebrow"><span class="copper-rule" aria-hidden="true"></span>О кафе</p>
+          <h2 id="about-title">Место, где собираются вместе</h2>
+          <p>«Камчатка на Амуре» — кафе в Комсомольске-на-Амуре, на втором этаже здания по проспекту Мира, 24/1.</p>
+          <a class="text-link" href="https://t.me/komsafisha/8949" target="_blank" rel="noopener">Анонс открытия в Komsagram</a>
+        </div>
+        <div class="about-art" aria-hidden="true">
+          <img src="./assets/images/amur.svg" width="800" height="468" loading="lazy" decoding="async" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section class="visit shell" id="visit" tabindex="-1" aria-labelledby="visit-title">
+      <div class="visit-layout">
+        <div>
+          <p class="eyebrow"><span class="copper-rule" aria-hidden="true"></span>Контакты</p>
+          <h2 id="visit-title">Запланируйте визит</h2>
+          <p class="visit-note">Актуальные часы работы и прямые контакты кафе пока не подтверждены.</p>
+        </div>
+        <div class="address-card">
+          <svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg>
+          <div class="address-content">
+            <p class="micro">Комсомольск-на-Амуре</p>
+            <address><span>Проспект Мира, 24/1</span>Второй этаж</address>
+            <div class="actions">
+              <a class="button button-primary" data-route href="https://yandex.ru/maps/?mode=routes&amp;rtext=~%D0%9A%D0%BE%D0%BC%D1%81%D0%BE%D0%BC%D0%BE%D0%BB%D1%8C%D1%81%D0%BA-%D0%BD%D0%B0-%D0%90%D0%BC%D1%83%D1%80%D0%B5%2C%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%9C%D0%B8%D1%80%D0%B0%2C%2024%2F1" target="_blank" rel="noopener">Построить маршрут</a>
+              <button class="button button-outline" type="button" data-copy hidden>
+                <svg class="icon" aria-hidden="true"><use href="#icon-copy"/></svg>Скопировать адрес
+              </button>
+            </div>
+            <p class="copy-feedback" data-copy-feedback role="status"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-layout">
+      <div>
+        <a class="footer-brand" href="#main">Камчатка на Амуре</a>
+        <p>Демонстрационная версия сайта</p>
+      </div>
+      <nav class="footer-links" aria-label="Навигация в подвале">
+        <a href="#about">О кафе</a>
+        <a href="#visit">Контакты</a>
+      </nav>
+      <address>Комсомольск-на-Амуре<br>Проспект Мира, 24/1 · 2 этаж</address>
+    </div>
+  </footer>
+
+  <nav class="mobile-actions" aria-label="Быстрые действия">
+    <a href="#visit"><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg>Контакты</a>
+    <a data-route href="https://yandex.ru/maps/?mode=routes&amp;rtext=~%D0%9A%D0%BE%D0%BC%D1%81%D0%BE%D0%BC%D0%BE%D0%BB%D1%8C%D1%81%D0%BA-%D0%BD%D0%B0-%D0%90%D0%BC%D1%83%D1%80%D0%B5%2C%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%9C%D0%B8%D1%80%D0%B0%2C%2024%2F1" target="_blank" rel="noopener">
+      <svg class="icon" aria-hidden="true"><use href="#icon-route"/></svg>Маршрут
+    </a>
+    <button type="button" data-copy aria-label="Скопировать адрес" hidden><svg class="icon" aria-hidden="true"><use href="#icon-copy"/></svg><span>Адрес</span></button>
+  </nav>
+  <p class="mobile-feedback" data-copy-feedback-mobile role="status"></p>
+</body>
+</html>

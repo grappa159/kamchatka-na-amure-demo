@@ -1,0 +1,85 @@
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(../fonts/cormorantgaramond-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(../fonts/cormorantgaramond-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(../fonts/manrope-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(../fonts/manrope-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/ibmplexmono-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/ibmplexmono-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --paper: #F3F0E7;
+  --sand: #E7E4DA;
+  --surface: #FCFAF5;
+  --deep: #183D43;
+  --marine: #315D62;
+  --pine: #3F5146;
+  --volcanic: #292D2C;
+  --copper: #B86C48;
+  --copper-hover: #9F5536;
+  --ink: #252C29;
+  --muted: #626C65;
+  --line: #D2D7CC;
+  --sky-light: #F3F0E7;
+  --display: "Cormorant Garamond", Georgia, serif;
+  --body: "Manrope", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --headline: clamp(2.875rem, 7.4vw, 6.5rem);
+  --section-title: clamp(2.25rem, 4.65vw, 3.75rem);
+  --body-size: clamp(1rem, 1.22vw, 1.0625rem);
+  --side: 64px;
+  --section-space: 112px;
+  --column-gap: 24px;
+  --header-height: 80px;
+  --panel-radius: 12px;
+  --button-radius: 8px;
+  --paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='29' height='31'%3E%3Cpath d='M1 4h1m8-1h1m5 7h1m7-5h1m-21 8h1m18-1h1m-12 5h1m-10 5h1m22-2h1m-10 4h1m-9 5h1m14-1h1' stroke='%237c6a51' stroke-opacity='.18' stroke-width='.7'/%3E%3C/svg%3E");
+}
+
+[data-lighting] { --sky-light: var(--paper); }
+[data-lighting="morning"] { --sky-light: #E8C59A; }
+[data-lighting="day"] { --sky-light: #F3F0E7; }
+[data-lighting="evening"] { --sky-light: #B86C48; }
+[data-lighting="night"] { --sky-light: #315D62; }
